@@ -14,11 +14,11 @@
 
 ## 👋 Sobre mí
 
-- 🎓 Estudiante de **Ingeniería en Informática** en la **Universidad Técnica Federico Santa María**
+- 🎓 Egresado de **Ingeniería en Informática** de la **Universidad Técnica Federico Santa María**
 - 📍 Concepción, Chile
 - 💻 Me gusta crear **aplicaciones web**, **herramientas de automatización** y **APIs / microservicios**
 - 🌱 Siempre aprendiendo nuevas tecnologías y buenas prácticas
-- 🤝 Abierto a colaborar en proyectos y oportunidades de práctica
+- 🤝 Abierto a colaborar en proyectos y a nuevas oportunidades laborales
 
 ## 🛠️ Tecnologías
 
