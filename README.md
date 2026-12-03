@@ -30,6 +30,7 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| [🧠 LLM Wiki Skill](https://github.com/diegobravov/llm-wiki-skill) · [npm](https://www.npmjs.com/package/@diegobravov/llm-wiki-skill) | Skill multi-agente + CLI (`npx @diegobravov/llm-wiki-skill init`) que crea y mantiene una LLM Wiki estilo Karpathy en Obsidian para Claude Code, Codex, Antigravity, Gemini CLI, Hermes y Cursor | Node.js · Markdown |
 | [⚡ ZeroLimit Video Compressor](https://github.com/diegobravov/ZeroLimit---Video-Compresor) | Compresor de video web sin límite de tamaño, con subida por fragmentos (chunked uploading) | Python |
 | [📺 IPTV Player](https://github.com/diegobravov/iptv-player) | Reproductor web de canales de TV en vivo, 100% frontend y listo para GitHub Pages | HTML · CSS · JS |
 | [🎬 BV-Anime](https://github.com/diegobravov/BV-Anime) | Portal web para explorar y ver series de anime | Python |
