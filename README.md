@@ -7,7 +7,7 @@
 <p>
   <a href="https://www.linkedin.com/in/diego-marcelo-bravo-vargas-5aa92824b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.instagram.com/diego.bv_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <img src="https://komarev.com/ghpvc/?username=egox12&style=for-the-badge&color=2c5364&label=VISITAS" alt="Visitas"/>
+  <img src="https://komarev.com/ghpvc/?username=diegobravov&style=for-the-badge&color=2c5364&label=VISITAS" alt="Visitas"/>
 </p>
 
 </div>
@@ -30,20 +30,20 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [⚡ ZeroLimit Video Compressor](https://github.com/egox12/ZeroLimit---Video-Compresor) | Compresor de video web sin límite de tamaño, con subida por fragmentos (chunked uploading) | Python |
-| [📺 IPTV Player](https://github.com/egox12/iptv-player) | Reproductor web de canales de TV en vivo, 100% frontend y listo para GitHub Pages | HTML · CSS · JS |
-| [🎬 BV-Anime](https://github.com/egox12/BV-Anime) | Portal web para explorar y ver series de anime | Python |
-| [🧩 MicroService](https://github.com/egox12/MicroService) | Aplicación basada en microservicios para gestionar estrategias de micronegocios | JavaScript |
-| [✅ TaskApp](https://github.com/egox12/TaskApp) | Gestor de tareas (CRUD) construido con React | JavaScript |
-| [📧 AutoMailSender](https://github.com/egox12/AutoMailSender) | Envío automático de correos con Gmail | Python |
+| [⚡ ZeroLimit Video Compressor](https://github.com/diegobravov/ZeroLimit---Video-Compresor) | Compresor de video web sin límite de tamaño, con subida por fragmentos (chunked uploading) | Python |
+| [📺 IPTV Player](https://github.com/diegobravov/iptv-player) | Reproductor web de canales de TV en vivo, 100% frontend y listo para GitHub Pages | HTML · CSS · JS |
+| [🎬 BV-Anime](https://github.com/diegobravov/BV-Anime) | Portal web para explorar y ver series de anime | Python |
+| [🧩 MicroService](https://github.com/diegobravov/MicroService) | Aplicación basada en microservicios para gestionar estrategias de micronegocios | JavaScript |
+| [✅ TaskApp](https://github.com/diegobravov/TaskApp) | Gestor de tareas (CRUD) construido con React | JavaScript |
+| [📧 AutoMailSender](https://github.com/diegobravov/AutoMailSender) | Envío automático de correos con Gmail | Python |
 
 ## 📊 Estadísticas
 
 <div align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=egox12&theme=tokyonight" alt="Estadísticas"/>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=egox12&theme=tokyonight" alt="Lenguajes"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diegobravov&theme=tokyonight" alt="Estadísticas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=diegobravov&theme=tokyonight" alt="Lenguajes"/>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=egox12&theme=tokyonight&hide_border=true&locale=es" alt="Racha"/>
+  <img src="https://streak-stats.demolab.com?user=diegobravov&theme=tokyonight&hide_border=true&locale=es" alt="Racha"/>
 </div>
 
 <div align="center">
