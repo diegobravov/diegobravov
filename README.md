@@ -40,8 +40,8 @@
 ## 📊 Estadísticas
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=egox12&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=egox12&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=egox12&theme=tokyonight" alt="Estadísticas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=egox12&theme=tokyonight" alt="Lenguajes"/>
   <br/>
   <img src="https://streak-stats.demolab.com?user=egox12&theme=tokyonight&hide_border=true&locale=es" alt="Racha"/>
 </div>
