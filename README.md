@@ -15,7 +15,7 @@
 ## 👋 Sobre mí
 
 - 🎓 Egresado de **Ingeniería en Informática** de la **Universidad Técnica Federico Santa María**
-- 📍 Concepción, Chile
+- 📍 Concepción, Chile / Curicó, Chile
 - 💻 Me gusta crear **aplicaciones web**, **herramientas de automatización** y **APIs / microservicios**
 - 🌱 Siempre aprendiendo nuevas tecnologías y buenas prácticas
 - 🤝 Abierto a colaborar en proyectos y a nuevas oportunidades laborales
